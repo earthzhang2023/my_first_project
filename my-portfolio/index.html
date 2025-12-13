@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的作品集</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 固定顶部导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">我的作品集</div>
+            <ul class="nav-menu">
+                <li><a href="#banner" class="nav-link" style="color: #101c3a;">首页</a></li>
+                <li><a href="#about" class="nav-link" style="color: #101c3a;">关于我</a></li>
+                <li><a href="#skills" class="nav-link" style="color: #101c3a;">技能</a></li>
+                <li><a href="#portfolio" class="nav-link" style="color: #101c3a;">作品集</a></li>
+                <li><a href="#contact" class="nav-link" style="color: #101c3a;">联系我</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Banner区域 -->
+    <section id="banner" class="section banner">
+        <div class="banner-content" style="display: flex; align-items: center; justify-content: space-between;">
+            <!-- 左侧文字介绍 -->
+            <div class="banner-text" style="flex: 1;">
+                <h1 class="banner-title">张博士的个人作品小站</h1>
+                <p class="banner-subtitle">开发者与创作者</p>
+                <p style="margin: 1.5rem 0;">
+                    欢迎来到我的个人作品小站，这里展示了我的开发与设计之路，记录了我的成长与创造。希望我的作品能够带给你灵感与启发！
+                </p>
+                <a href="#about" class="btn-primary">了解更多</a>
+            </div>
+            <!-- 右侧头像占位，待添加头像 -->
+            <div class="banner-avatar" style="flex: 0 0 150px; height: 150px; display: flex; align-items: center; justify-content: center;">
+                <div class="placeholder-image" style="width: 120px; height: 120px; background: #f0f0f0; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #aaa; font-size: 1.1rem;">
+                    头像占位
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>大家好，我是张博士，一名专注于前端开发与用户体验设计的工程师。拥有计算机科学博士学位，热爱编程、探索新技术。平时喜欢构建有趣的网页应用，并关注产品美学和实用性。未来希望在科技领域不断成长，为创造更好的数字体验贡献自己的力量。</p>
+                </div>
+                <div class="about-image">
+                    <div class="placeholder-image">头像占位符</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能 -->
+    <!-- 引入Font Awesome CDN（建议放在<head>，这里只作为示例） -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">技能</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-html5" style="color:#e44d26; font-size:2.5rem;"></i></div>
+                    <div class="skill-name">HTML</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-css3-alt" style="color:#1572b6; font-size:2.5rem;"></i></div>
+                    <div class="skill-name">CSS</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-js-square" style="color:#f7df1e; font-size:2.5rem;"></i></div>
+                    <div class="skill-name">JavaScript</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-python" style="color:#3776ab; font-size:2.5rem;"></i></div>
+                    <div class="skill-name">Python</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-mouse-pointer" style="color:#6366f1; font-size:2.5rem;"></i></div>
+                    <div class="skill-name">Cursor</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-robot" style="color:#6e57e0; font-size:2.5rem;"></i></div>
+                    <div class="skill-name">AI Prompting</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品集 -->
+    <section id="portfolio" class="section portfolio">
+        <div class="container">
+            <h2 class="section-title">作品集</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://picsum.photos/400/300?random=1" alt="个人博客系统" style="width:100%;height:auto;border-radius:8px;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>个人博客系统</h3>
+                        <p>基于React和Node.js开发的响应式个人博客平台，支持Markdown编辑和分类管理，移动端体验友好。</p>
+                        <a href="#" class="btn-secondary">查看详情</a>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://picsum.photos/400/300?random=2" alt="天气查询小程序" style="width:100%;height:auto;border-radius:8px;">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>天气查询小程序</h3>
+                        <p>使用HTML、CSS、JavaScript和开放API实现的天气信息查询工具，支持多城市切换，界面简洁直观。</p>
+                        <a href="#" class="btn-secondary">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我 -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <div class="contact-form-wrapper" style="display: flex; justify-content: center; align-items: flex-start;">
+                <form class="contact-form" style="max-width: 400px; width: 100%; background: #fff; padding: 32px 24px; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.07);">
+                    <div class="form-group" style="margin-bottom: 18px;">
+                        <label for="name" style="display: block; margin-bottom: 6px; color: #333;">姓名</label>
+                        <input id="name" type="text" placeholder="请输入您的姓名" required style="width:100%;padding:10px 12px;border:1px solid #ddd;border-radius:5px;font-size:1rem;">
+                    </div>
+                    <div class="form-group" style="margin-bottom: 18px;">
+                        <label for="email" style="display: block; margin-bottom: 6px; color: #333;">邮箱</label>
+                        <input id="email" type="email" placeholder="请输入您的邮箱" required style="width:100%;padding:10px 12px;border:1px solid #ddd;border-radius:5px;font-size:1rem;">
+                    </div>
+                    <div class="form-group" style="margin-bottom: 22px;">
+                        <label for="message" style="display: block; margin-bottom: 6px; color: #333;">消息内容</label>
+                        <textarea id="message" rows="5" placeholder="请输入您的留言" required style="width:100%;padding:10px 12px;border:1px solid #ddd;border-radius:5px;font-size:1rem;resize:vertical;"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width:100%;padding:12px 0;font-size:1.05rem;background:#6366f1;color:#fff;border:none;border-radius:5px;cursor:pointer;">发送消息</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 我的作品集. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
